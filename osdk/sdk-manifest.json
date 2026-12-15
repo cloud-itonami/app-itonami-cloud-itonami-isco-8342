@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isco-834-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsco8342",
+  "ontologySha256": "291f6ad1797b4348118b16875985110a8926c4faf691c10e0263fe6ac4d25b62",
+  "ontologyMetadataSha256": "3099b8c3721c3aabdfaa8bbbfa3f34d8b16cb8150b94b667956f67bd836ad548",
+  "sdkTreeSha256": "8bb94189633ea6e32b27574f1e9764ab19581b49422845eaf355477bcdf0d0ba",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "1395d1438ea60c4c2747ce9c54fea7113fdb9763066cb92bc7b030e7054dd09e"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "b8156d0aee7bef933c48c367aec51ed3b988df0c223d98db35d3d38cfbb3511d"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "5894bd65281d1c6e4bb1d7789da5ff118084d4e3823852953368e665a040800d"
+    },
+    {
+      "path": "sdk/ontology/actions/dispatchRobotAssignment.ts",
+      "sha256": "8e090d063e58c77dcb0040f280bdd3ec786a549e994f2e874514142c3a3bb3ef"
+    },
+    {
+      "path": "sdk/ontology/actions/governProposalDecision.ts",
+      "sha256": "09acc0ab9417569200ff8d57e19fc87e8429178d5ce1e53cc74b8ea24f277e6f"
+    },
+    {
+      "path": "sdk/ontology/actions/recordAuditEntry.ts",
+      "sha256": "3cac30d4b5925e36766de89e5b3f808e1fdeea5ddb3b61c3307fd38eb0dd359b"
+    },
+    {
+      "path": "sdk/ontology/actions/runAdvisorEvaluation.ts",
+      "sha256": "bfe4dddbdfc5dd6a98cf95660bce02dc724415fdbc3939ca0dc9646b106db966"
+    },
+    {
+      "path": "sdk/ontology/actions/submitExcavationProposal.ts",
+      "sha256": "fdb28c9a4ea87f306827af630302001891b8ad78df60b0238d43925acfe11b9c"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "1f7863dd4bbebc07d474f836762e033c7d484e69c87274d588061feaac079d1b"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "cc2bea9d0e14b41e243458cc84a118462ae00bad4b0bd95b96229571bb744d93"
+    },
+    {
+      "path": "sdk/ontology/objects/AuditLedgerEntry.ts",
+      "sha256": "802534501baf0600ea52cbd2ded0425f9af5596744b307ee85ad0c0f1baa16d6"
+    },
+    {
+      "path": "sdk/ontology/objects/EarthmovingAdvisor.ts",
+      "sha256": "fb0325dc73d9a88de0810432f441b476037431d97dd639edd9a599a2d89e9d97"
+    },
+    {
+      "path": "sdk/ontology/objects/EarthmovingGovernor.ts",
+      "sha256": "0da15b1e30ae84b4a0febd2b6b9927a0ce34502236fc4d861bc478ee2e5e2168"
+    },
+    {
+      "path": "sdk/ontology/objects/ExcavationProposal.ts",
+      "sha256": "482cb117b837300734af3c894a1038598740a5e520079aeab47695d00ecf7834"
+    },
+    {
+      "path": "sdk/ontology/objects/ExcavationSite.ts",
+      "sha256": "d7dd7165032cce9e6300704c7c8620d73a8bfe74f1739f2d6cc52e0b7d1c7caa"
+    },
+    {
+      "path": "sdk/ontology/objects/SurveyRobot.ts",
+      "sha256": "2530893f303feb18b29c35e7a822c32ef669ff18f3d93d1806b506c185a489e7"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
