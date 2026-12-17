@@ -1,11 +1,33 @@
 export const REPO_FULL_NAME = "cloud-itonami/app-itonami-cloud-itonami-isco-8342" as const;
 export const ONTOLOGY_RID = "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isco-834-v1" as const;
-export const ONTOLOGY_NAMESPACE = "cloud.itonami.earthmovingisco8342" as const;
+export const ONTOLOGY_NAMESPACE = "cloud.itonami.isco8342" as const;
 export const ONTOLOGY_API_NAME = "cloudItonamiAppItonamiCloudItonamiIsco8342" as const;
-export const ONTOLOGY_DISPLAY_NAME = "Earthmoving Operations Governance" as const;
-export const ONTOLOGY_SUMMARY = "Ontology for ISCO-08 8342 earthmoving plant operations, governing excavation proposals through a langgraph pipeline with hard safety invariants on cleared-depth ceilings and cleared-zone membership." as const;
-export const INTERFACE_API_NAME = "DomainGovernedArtifact" as const;
-export const SDK_PACKAGE_NAME = "@itonami/earthmoving-isco-8342-osdk/1" as const;
+export const ONTOLOGY_DISPLAY_NAME = "ISCO-8342 Canonical Taxonomy" as const;
+export const ONTOLOGY_SUMMARY = "ISCO-8342: cloud-itonami-isco-8342" as const;
+export const INTERFACE_API_NAME = "gov.DomainGovernedArtifact" as const;
+export const CROSS_ONTOLOGY_MODE = true as const;
+export const ONTOLOGY_VERIFICATION_STATE = "confirmed" as const;
+export const CANONICAL_PARENT_OBJECT = "oac.BunruiTaikeiScheme" as const;
+export const CANONICAL_PARENT_INTERFACE = "oac.ShokugyoGyoseiBunrui" as const;
+export const IMPORTED_ONTOLOGY_REFS = ["west-manifest.governance-core (gov.DomainGovernedArtifact, gov.RepositoryAnchor)","itonami.oac.keisan.shushu (oac.BunruiTaikeiScheme)"] as const;
+export const CROSS_ONTOLOGY_LINKS = [
+  {
+    "apiName": "isco8342ToRepositoryAnchor",
+    "fromObject": "Isco8342SchemeEntry",
+    "targetObject": "gov.RepositoryAnchor",
+    "targetOntology": "west-manifest.governance-core",
+    "foreignKey": "repositoryAnchorId"
+  },
+  {
+    "apiName": "isco8342ToCanonicalParent",
+    "fromObject": "Isco8342SchemeEntry",
+    "targetObject": "oac.BunruiTaikeiScheme",
+    "targetOntology": "itonami.oac.keisan.shushu",
+    "foreignKey": "canonicalTargetId"
+  }
+] as const;
+export const MD_DOCS_INDEXED = 9 as const;
+export const SDK_PACKAGE_NAME = "@itonami/isco-8342-osdk/1" as const;
 export const GREEN_CROSS_ADR = "ADR-2608130100" as const;
 export const CREDENTIAL_CARDS_ADR = "ADR-0093" as const;
 export const RESERVED_YATAVERSE_PORT = 8788 as const;
@@ -17,33 +39,23 @@ export const GOVERNANCE_STATUSES = ["admitted", "passed", "recorded", "blocked"]
 export type GovernanceStatus = (typeof GOVERNANCE_STATUSES)[number];
 
 export const OBJECT_TYPE_PRIMARY_KEYS = {
-  "ExcavationSite": "siteId",
-  "ExcavationProposal": "proposalId",
-  "EarthmovingAdvisor": "advisorId",
-  "EarthmovingGovernor": "governorId",
-  "SurveyRobot": "robotId",
-  "AuditLedgerEntry": "entryId"
+  "Isco8342SchemeEntry": "schemeEntryId",
+  "Isco8342ConceptNode": "conceptNodeId",
+  "Isco8342CrosswalkEdge": "crosswalkEdgeId",
+  "Isco8342Receipt": "receiptId"
 } as const;
 export const ACTION_BINDINGS = {
-  "submit-excavation-proposal": {
-    "objectType": "ExcavationProposal",
-    "primaryKey": "proposalId"
+  "confirm-taxonomy-scheme": {
+    "objectType": "Isco8342SchemeEntry",
+    "primaryKey": "schemeEntryId"
   },
-  "run-advisor-evaluation": {
-    "objectType": "EarthmovingAdvisor",
-    "primaryKey": "advisorId"
+  "register-concept-node": {
+    "objectType": "Isco8342ConceptNode",
+    "primaryKey": "conceptNodeId"
   },
-  "govern-proposal-decision": {
-    "objectType": "EarthmovingGovernor",
-    "primaryKey": "governorId"
-  },
-  "dispatch-robot-assignment": {
-    "objectType": "SurveyRobot",
-    "primaryKey": "robotId"
-  },
-  "record-audit-entry": {
-    "objectType": "AuditLedgerEntry",
-    "primaryKey": "entryId"
+  "record-crosswalk-edge": {
+    "objectType": "Isco8342CrosswalkEdge",
+    "primaryKey": "crosswalkEdgeId"
   }
 } as const;
 export type ActionApiName = keyof typeof ACTION_BINDINGS;

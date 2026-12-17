@@ -1,6 +1,6 @@
-export { AuditLedgerEntry } from './objects/AuditLedgerEntry.js';
-export { EarthmovingAdvisor } from './objects/EarthmovingAdvisor.js';
-export { EarthmovingGovernor } from './objects/EarthmovingGovernor.js';
-export { ExcavationProposal } from './objects/ExcavationProposal.js';
-export { ExcavationSite } from './objects/ExcavationSite.js';
-export { SurveyRobot } from './objects/SurveyRobot.js';
+export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
+export { Isco8342ConceptNode } from './objects/Isco8342ConceptNode.js';
+export { Isco8342CrosswalkEdge } from './objects/Isco8342CrosswalkEdge.js';
+export { Isco8342Receipt } from './objects/Isco8342Receipt.js';
+export { Isco8342SchemeEntry } from './objects/Isco8342SchemeEntry.js';
+export { BunruiTaikeiScheme } from './objects/BunruiTaikeiScheme.js';
